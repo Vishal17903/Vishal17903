@@ -1,4 +1,3 @@
-## Hi there 👋
 # Hi there, I'm Vishal Mali! 👋
 
 ### 💻 Aspiring Web Developer | Tech Enthusiast | MCA Student
@@ -54,13 +53,15 @@ A machine learning-based health-risk prediction platform that provides personali
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vishal17903&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishal17903&layout=compact&theme=tokyonight)
 
----
+![GitHub Streak](https://streak-stats.demolab.com/?user=Vishal17903&theme=tokyonight)
+
 
 ## 🤝 Connect With Me
 
