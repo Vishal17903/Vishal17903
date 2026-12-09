@@ -51,13 +51,15 @@ A weather application that allows users to search for cities and view current we
 
 🔗 [Live Demo](https://weathercast-vm.netlify.app/)
 
-### 3. Re-SHARE
+### 3. Re-SHARE(Desktop application)
 
 A used-book marketplace that connects students for buying and selling academic books at affordable prices.
+🔗 [Live Demo](https://re-share.onrender.com/)
 
 ### 4. TwinCare
 
 A machine learning-based health-risk prediction platform that provides personalized recommendations and What-If analysis.
+🔗 [Live Demo](https://twincare-vlqy.onrender.com/)
 
 ---
 
